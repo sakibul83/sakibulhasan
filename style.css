@@ -1084,6 +1084,121 @@ footer {
 
 
 
+/* =====================================
+   HOMEPAGE IMAGE RESPONSIVENESS FIX
+   ===================================== */
+
+/* About / Profile Section */
+.home-page .about-header {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+    padding: 120px 20px 50px;
+}
+
+.home-page .about-pic {
+    width: min(75vw, 280px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
+}
+
+.home-page .about-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Highlighted Work */
+.home-page .mini-grid {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.home-page .mini-card {
+    width: min(100%, 320px);
+    max-width: none;
+    min-width: 0;
+}
+
+.home-page .mini-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Certificates */
+.home-page .certificate-gallery {
+    width: 100%;
+}
+
+.home-page .certificate-card {
+    min-width: 0;
+}
+
+.home-page .certificate-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Small iPhones */
+@media (max-width: 480px) {
+
+    .home-page .about-header {
+        min-height: 100svh;
+        padding: 105px 15px 40px;
+    }
+
+    .home-page .about-pic {
+        width: min(70vw, 200px);
+    }
+
+    .home-page .about-text {
+        width: 100%;
+        margin: 1.5rem auto;
+    }
+
+    .home-page .btn-group {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .home-page .mini-grid {
+        padding: 0 5px;
+        gap: 20px;
+    }
+
+    .home-page .mini-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .home-page .certificate-gallery {
+        padding: 12px;
+        gap: 15px;
+    }
+
+    .home-page .certificate-card {
+        width: 100%;
+        max-width: none;
+        padding: 12px;
+    }
+
+    .home-page .certificate-image {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+
+
+
+
 
 
 

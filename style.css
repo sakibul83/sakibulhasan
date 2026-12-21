@@ -1073,137 +1073,33 @@ footer {
 
 
 
+.social-bar a.github { color: #fff; }
 
-
-
-
-
-
-
-
-
-
-
-/* =====================================
-   HOMEPAGE IMAGE RESPONSIVENESS FIX
-   ===================================== */
-
-/* About / Profile Section */
-.home-page .about-header {
-    height: auto;
-    min-height: 100vh;
-    overflow: visible;
-    padding: 120px 20px 50px;
+/* Stop the fixed social icons covering the hero on phones */
+@media (max-width: 768px) {
+    .social-bar {
+        position: static;
+        transform: none;
+        flex-direction: row;
+        justify-content: center;
+        gap: 22px;
+        padding: 20px 0 0;
+    }
+    .social-bar a { margin-bottom: 0; }
 }
 
-.home-page .about-pic {
-    width: min(75vw, 280px);
-    height: auto;
-    aspect-ratio: 1 / 1;
-    flex-shrink: 0;
-}
-
-.home-page .about-pic img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-}
-
-/* Highlighted Work */
-.home-page .mini-grid {
-    width: 100%;
-    max-width: 1000px;
-}
-
-.home-page .mini-card {
-    width: min(100%, 320px);
-    max-width: none;
-    min-width: 0;
-}
-
-.home-page .mini-card img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-}
-
-/* Certificates */
-/* Fix profile image on mobile */
-.about-pic {
-    width: 200px !important;
-    height: 200px !important;
-    min-width: 200px;
-    min-height: 200px;
-    max-width: 200px;
-    max-height: 200px;
-    flex: 0 0 200px;
-    aspect-ratio: 1 / 1;
-    border-radius: 50%;
-    overflow: hidden;
-    display: block;
-    margin: 0 auto 20px;
-}
-
-.about-pic img,
-img.about-pic {
-    display: block;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover;
-    object-position: center;
-    border-radius: 50%;
-}
-/* Small iPhones */
+/* Calmer hero on small phones (iPhone SE) */
 @media (max-width: 480px) {
-
-    .home-page .about-header {
-        min-height: 100svh;
-        padding: 105px 15px 40px;
-    }
-
-    .home-page .about-pic {
-        width: min(70vw, 200px);
-    }
-
-    .home-page .about-text {
-        width: 100%;
-        margin: 1.5rem auto;
-    }
-
-    .home-page .btn-group {
-        flex-wrap: wrap;
-        gap: 10px;
-    }
-
-    .home-page .mini-grid {
-        padding: 0 5px;
-        gap: 20px;
-    }
-
-    .home-page .mini-card {
-        width: 100%;
-        max-width: 320px;
-    }
-
-    .home-page .certificate-gallery {
-        padding: 12px;
-        gap: 15px;
-    }
-
-    .home-page .certificate-card {
-        width: 100%;
-        max-width: none;
-        padding: 12px;
-    }
-
-    .home-page .certificate-image {
-        width: 100%;
-        max-width: 100%;
-    }
+    .home-page .about-text h1 { font-size: 2rem; }
+    .home-page .about-text p  { font-size: 0.95rem; }
+    .home-page .about-text .dynamic-text { font-size: 1.1rem; }
+    .home-page .btn-group .btn { padding: 10px 16px; font-size: 0.85rem; }
 }
 
+/* Dark-on-dark text in the certificates section */
+.certificates h2 { color: #fff; }
+.certificate-title { color: #fff; }
+.certificate-description { color: #ddd; }
 
 
 
